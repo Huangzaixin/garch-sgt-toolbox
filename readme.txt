@@ -4,4 +4,4 @@ This Matlab toolbox helps readers to reproduce the Chinese paper "基于SGT分�
 Author: Zaixin Huang
 Email: eric.huangzaixin@gmail.com
 This version: 2023.10.01
-If you find any bugs, please contact me.
+If you find any bugs, please contact me. I will acknowledge your contributions in the revised code, thanks.
